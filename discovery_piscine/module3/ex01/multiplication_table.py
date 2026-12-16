@@ -1,4 +1,4 @@
- #!/usr/bin/env python3
+#!/usr/bin/env python3
 x= int (input("Enter a number: \n"))
 for i in range(0,10 ):
     print (x,"x",i,"=",x*i)
