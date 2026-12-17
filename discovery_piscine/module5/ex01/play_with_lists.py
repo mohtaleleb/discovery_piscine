@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 
-x = [2, 8, 9, 48, 8, 22, -12, 2]
-y = x.copy()
+numbers = [2, 8, 9, 48, 8, 22, -12, 2]
 
-print("Original list:", x)
+new_numbers = []
 
-for i in range(y):
-    y[i] += 2
+for i in numbers:
+    new_numbers.append(i + 2)
 
-print("New list:", y)
+print("Original list:", numbers)
+print("New list:", new_numbers)
